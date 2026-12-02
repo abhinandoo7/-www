@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login and Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form onsubmit="return register()">
+
+    <input type="text" id="name" placeholder="Enter Name">
+    <p id="nameError"></p>
+
+    <input type="text" id="email" placeholder="Enter Email">
+    <p id="emailError"></p>
+
+    <input type="password" id="password" placeholder="Enter Password">
+    <p id="passError"></p>
+
+    <button type="submit">Register</button>
+</form>
+
+<hr>
+
+<h2>Login Form</h2>
+
+<form onsubmit="return login()">
+
+    <input type="text" id="loginEmail" placeholder="Enter Email">
+    <p id="loginEmailError"></p>
+
+    <input type="password" id="loginPassword" placeholder="Enter Password">
+    <p id="loginPassError"></p>
+
+    <button type="submit">Login</button>
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>

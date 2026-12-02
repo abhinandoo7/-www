@@ -1,0 +1,28 @@
+
+body {
+    text-align: center;
+    font-family: Arial;
+}
+
+form {
+    width: 300px;
+    margin: auto;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background: navy;
+    color: white;
+    border: none;
+}
+
+p {
+    color: red;
+    font-size: 14px;
+}

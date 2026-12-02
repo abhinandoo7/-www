@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>My Image Gallery</h1>
+
+<div class="gallery">
+    <img src="C:\Users\abhin\OneDrive\Documents\web practice\w5\img1.jpg" onclick="show(0)">
+    <img src="C:\Users\abhin\OneDrive\Documents\web practice\w5\img2.jpg" onclick="show(1)">
+    <img src="C:\Users\abhin\OneDrive\Documents\web practice\w5\Picsart_26-05-28_23-55-45-175.jpg" onclick="show(2)">
+    <img src="C:\Users\abhin\OneDrive\Documents\web practice\w5\Picsart_26-05-29_00-06-00-988.jpg" onclick="show(3)">
+
+
+</div>
+
+<div class="slideshow">
+    <img id="slide" src="C:\Users\abhin\OneDrive\Documents\web practice\w5\img1.jpg">
+
+    <br>
+    <button onclick="prev()">Previous</button>
+    <button onclick="next()">Next</button>
+    <button onclick="auto()">Auto Play</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

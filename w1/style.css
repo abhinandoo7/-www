@@ -1,0 +1,63 @@
+
+
+header {
+    background: navy;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.hero {
+    background: lightblue;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+button {
+    padding: 10px;
+    margin: 15px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 30px;
+}
+
+.services div {
+    background: lightgray;
+    padding: 30px;
+    text-align: center;
+}
+
+footer {
+    background: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+    }
+}
+

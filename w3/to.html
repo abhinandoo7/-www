@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let task=[];
+        function show(){
+            list.innerHTML="";
+            task.forEach((t,i) => {
+                list.innerHTML+=
+                    `
+                <li>${t.done?"<s>"+t.text+"</s>":t.text}
+                    <button onclick="done(${i})">done</button>
+                    <button onclick="del(${i})">delete</button>`;
+                
+            });
+        }
+        function add(){
+            task.push({text:text.value,done:false});
+            task.value="";
+            show();
+        }
+        function done(i){task[i].done=true;show();}
+        function del(i){task.splice(i,1);show();}
+
+    </script>
+</head>
+<body>
+    <h2>To-Do list</h2>
+    <input id="task">
+    <button onclick="add()">add</button>
+    <ul id="list"></ul>
+
+    
+</body>
+</html>
